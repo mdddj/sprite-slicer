@@ -1,0 +1,21 @@
+[package]
+name = "sprite-slicer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Sprite-sheet slicing, transparent sprite detection, action grouping, background removal, frame normalization, and GIF preview export."
+readme = "README.md"
+documentation = "https://docs.rs/sprite-slicer"
+repository = "https://github.com/mdddj/sprite-slicer"
+homepage = "https://github.com/mdddj/sprite-slicer"
+license = "MIT OR Apache-2.0"
+keywords = ["sprite", "spritesheet", "pixel-art", "gamedev", "image"]
+categories = ["command-line-utilities", "multimedia::images"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+gif = "0.13"
+image = "0.25"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"

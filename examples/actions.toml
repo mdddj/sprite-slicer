@@ -1,0 +1,11 @@
+[[actions]]
+name = "idle"
+frames = [0, 1, 2, 3]
+
+[[actions]]
+name = "walk"
+frames = [4, 5, 6, 7]
+
+[[actions]]
+name = "attack"
+frames = [8, 9, 10, 11]

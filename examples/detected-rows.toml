@@ -1,0 +1,31 @@
+[[actions]]
+name = "row_00"
+frames = [0, 1, 2, 3, 4, 5]
+
+[[actions]]
+name = "row_01"
+frames = [9, 6, 7, 10, 8, 11, 13, 12]
+
+[[actions]]
+name = "row_02"
+frames = [18, 19, 20, 21, 15, 16, 14, 17]
+
+[[actions]]
+name = "row_03"
+frames = [22, 27, 24, 25, 23, 26, 28]
+
+[[actions]]
+name = "row_04"
+frames = [29, 30, 33, 31, 32, 35, 34]
+
+[[actions]]
+name = "row_05"
+frames = [36, 37, 38, 39, 41, 40, 42]
+
+[[actions]]
+name = "row_06"
+frames = [43, 44, 47, 46, 45, 48]
+
+[[actions]]
+name = "row_07"
+frames = [50, 49, 51, 54, 53, 52]
